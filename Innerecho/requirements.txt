@@ -5,6 +5,7 @@ uvicorn
 requests
 scikit-learn
 pandas
+Numpy
 joblib>=1.3
 matplotlib
 faster-whisper>=1.1
