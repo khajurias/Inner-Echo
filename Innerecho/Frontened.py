@@ -638,6 +638,32 @@ if not st.session_state.access_token:
         """
         <style>
         [data-testid="stSidebar"] { display:none; }
+        :root {
+          --navy:#466e5b;
+          --navy-deep:#304b3d;
+          --navy-soft:#5e8066;
+          --gold:#88ad7f;
+          --gold-light:#dbe8cf;
+          --paper:#f4f8f2;
+          --ink:#36473c;
+          --muted:#758477;
+          --line:#dce7dc;
+        }
+        [data-testid="stAppViewContainer"], [data-testid="stMain"] {
+          background:linear-gradient(135deg,#f7faf4 0%,#edf4ec 100%) !important;
+        }
+        .auth-topbar { border-color:#dce7dc; }
+        .auth-brand, .auth-hero h1 { color:#466e5b !important; }
+        .auth-hero { background:#f4f7ed; border-color:#dce7dc; }
+        .auth-hero p { color:#6e7c6f !important; }
+        .landing-kicker { color:#7b916d !important; }
+        .auth-small-note { color:#82927f !important; }
+        div[data-baseweb="input"] > div, div[data-baseweb="textarea"] > div {
+          border-color:#bfd2bd !important;
+        }
+        .stButton > button:focus, [data-testid="stFormSubmitButton"] > button:focus {
+          box-shadow:0 0 0 .2rem rgba(136,173,127,.28) !important;
+        }
         </style>
         """,
         unsafe_allow_html=True,
