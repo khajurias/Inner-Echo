@@ -414,7 +414,7 @@ st.markdown(
     /* Compact, centred content: no browser zoom needed on a typical laptop. */
     .block-container {
       width: 100%; max-width: 1180px !important;
-      padding: 0 2rem 2rem !important;
+      padding: 4rem 2rem 2rem !important;
       margin-left: auto; margin-right: auto;
       animation: fade-in .28s ease-out;
     }
@@ -507,6 +507,9 @@ st.markdown(
       color:#fff !important; font-weight:650; padding:.42rem .85rem;
       transition:background .15s ease, transform .15s ease;
     }
+    .stButton > button p, [data-testid="stFormSubmitButton"] > button p {
+      color:#fff !important;
+    }
     .stButton > button:hover, [data-testid="stFormSubmitButton"] > button:hover {
       background:var(--navy-soft) !important; border-color:var(--gold) !important;
       color:#fff !important; transform:translateY(-1px);
@@ -586,7 +589,7 @@ st.markdown(
     .reflection-mood-label { color:#526d91; font-size:17px; font-weight:800; }
     .reflection-disclaimer { color:#8995a3; font-size:10px; line-height:1.5; margin:10px 0 0; }
     @media (max-width: 720px) {
-      .block-container { max-width:100% !important; padding:1rem 1rem 2rem !important; }
+      .block-container { max-width:100% !important; padding:4rem 1rem 2rem !important; }
       .masthead-note { display:none; }
       .landing-title { letter-spacing:-1.5px; }
       .landing-features { grid-template-columns:1fr; }
@@ -594,7 +597,7 @@ st.markdown(
       .auth-hero h1 { letter-spacing:-1.5px; }
     }
     @media (max-width: 640px) {
-      .block-container { padding:.8rem .75rem 1.5rem !important; }
+      .block-container { padding:4rem .75rem 1.5rem !important; }
       .brand-title { font-size:22px; }
       .section-title { font-size:24px; }
       .auth-hero { padding:2rem .75rem; }
